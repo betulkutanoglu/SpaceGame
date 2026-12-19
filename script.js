@@ -84,7 +84,7 @@ function startGameLoop() {
                 meteor.remove();
 
                 if (health <= 0) {
-                    alert("Oops yandın...OYUN BİTTİ ! Skorun: " + score);
+                    alert("OYUN BİTTİ ! Skorun: " + score);
                     window.location.reload();
                 }
             }

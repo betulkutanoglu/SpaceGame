@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    background-color: #14105f;
+    background-color: #14105b;
     overflow: hidden;
     font-family: 'Courier New', Courier, Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
@@ -12,7 +12,7 @@ body {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background-color: rgba(115, 156, 199, 0.95);
+    background-color: rgba(146, 183, 222, 0.95);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -32,7 +32,7 @@ body {
 
 .start-content h1 {
     font-size: 32px;
-    color: #4a679c;
+    color: #3d64ac;
     text-shadow: 0 0 10px #494646;
     margin-bottom: 20px;
 }
@@ -97,7 +97,7 @@ body {
     position: absolute;
     width: 4px;
     height: 20px;
-    background-color: #620202;
+    background-color: #730303;
     box-shadow: 0 0 10px #112d3f;
     border-radius: 2px;
     z-index: 5;
