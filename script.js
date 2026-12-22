@@ -135,7 +135,7 @@ function startMeteorSpawner() {
         el.innerText = '☄️';
         el.style.left = Math.random() * Math.max(0, fieldWidth - 50) + 'px';
         el.style.top = '0px';
-        el.style.zIndex = '2';
+        el.style.zIndex = '1';
         gameField.appendChild(el);
 
         activeMeteors.push({
