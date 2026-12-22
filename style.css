@@ -12,7 +12,7 @@ body {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background-color: rgba(146, 183, 222, 0.95);
+    background-color: rgba(155, 184, 215, 0.95);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -27,13 +27,13 @@ body {
     padding: 40px;
     border-radius: 20px;
     border: 2px solid #100606;
-    box-shadow: 0 0 20px #170f5f;
+    box-shadow: 0 0 20px #120b53;
 }
 
 .start-content h1 {
     font-size: 32px;
-    color: #3d64ac;
-    text-shadow: 0 0 10px #494646;
+    color: #a0b5da;
+    text-shadow: 0 0 10px #898484;
     margin-bottom: 20px;
 }
 
@@ -44,7 +44,7 @@ body {
 
 /* Başlat Butonu */
 #start-btn {
-    background-color:  rgba(20, 25, 48, 0.8);
+    background-color:  rgba(25, 32, 61, 0.8);
     color: white;
     border: none;
     padding: 15px 35px;
